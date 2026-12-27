@@ -1,4 +1,4 @@
-const CACHE_NAME = 'gym-routine-v1';
+const CACHE_NAME = 'gym-routine-v2';
 const ASSETS = [
   './',
   './index.html',
